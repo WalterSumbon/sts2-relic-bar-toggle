@@ -1,0 +1,11 @@
+{
+  "id": "RelicBarToggle",
+  "name": "Relic Bar Toggle",
+  "author": "xiahan",
+  "description": "Adds a T hotkey to toggle the relic inventory bar.",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
